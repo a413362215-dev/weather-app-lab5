@@ -1,0 +1,3 @@
+weather/
+__pycache__/
+*.db
